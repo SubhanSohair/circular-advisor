@@ -1,0 +1,14 @@
+product_id,name,category,material_composition,weight_kg,age_years,condition,repairability_score,modular,hazardous,demand_secondary_market
+P001,Industrial drill,Power tool,"steel:55; copper:15; abs_plastic:25; pcb_electronics:5",3.2,4,good,7.5,yes,no,high
+P002,Cordless screwdriver ,power tool,"abs_plastic:45;lithium_ion_cell:20;copper:10;steel:20;pcb_electronics:5",1.1,6,Poor,4,no,yes,medium
+P003,Office chair,Furniture,"steel:40;pp_plastic:30;aluminium:15;rubber:15",14,8,fair,8,Y,no,medium
+P004,Coffee machine,Appliance,"steel:30;abs_plastic:40;pcb_electronics:8;glass:12;copper:10",6.5,3,good,,no,no,high
+P005,E-bike battery,Battery,"lithium_ion_cell:70;aluminium:20;pcb_electronics:10",2.8,5,fair,3,yes,yes,low
+P006,Laptop,IT equipment,"aluminium:30;abs_plastic:20;pcb_electronics:25;lithium_ion_cell:15;glass:10",1.6,4,good,6,yes,yes,high
+P007,Washing machine,Appliance,"steel:60;pp_plastic:20;copper:8;rubber:7;pcb_electronics:5",68,11,poor,5,no,no,low
+P008,Wooden table,Furniture,"wood:85;steel:15",22,15,good,9,yes,no,medium
+P009,Electric motor,Industrial component,"steel:50;copper:35;aluminium:15",12,7,Good,7,yes,no,high
+P010,Smartphone,IT equipment,"aluminium:20;glass:25;pcb_electronics:30;lithium_ion_cell:20;copper:5",0.2,3,poor,3.5,no,yes,medium
+P003,Office chair,Furniture,"steel:40;pp_plastic:30;aluminium:15;rubber:15",14,8,fair,8,Y,no,medium
+P011,LED lamp,Lighting,"aluminium:40;glass:30;pcb_electronics:20;abs_plastic:10",0.9,2,good,,no,no,low
+P012,Hydraulic pump,Industrial component,"steel:70;aluminium:20;rubber:10",35,9,fair,6.5,yes,no,high

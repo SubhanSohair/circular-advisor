@@ -1,0 +1,11 @@
+material,recyclability_rate,embodied_co2_kg_per_kg,critical_raw_material
+steel,0.85,1.9,no
+aluminium,0.75,8.2,no
+copper,0.65,3.8,yes
+abs_plastic,0.20,3.1,no
+pp_plastic,0.30,1.9,no
+glass,0.70,1.2,no
+lithium_ion_cell,0.45,12.5,yes
+pcb_electronics,0.35,25.0,yes
+rubber,0.15,2.8,no
+wood,0.50,0.4,no
